@@ -1,4 +1,5 @@
 #include<stdio.h>
+//program that converts a positive integer to a specified base (between 2 and 16) and prints the result.
 
 void convertToBase(int n, int b){
     char result[32];
