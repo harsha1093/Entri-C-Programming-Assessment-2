@@ -1,5 +1,7 @@
 #include<stdio.h>
 
+//program that uses functions to evaluate a simple arithmetic expression given two numbers and an operator.
+
 float add(float a, float b)
 {
     return a + b;
