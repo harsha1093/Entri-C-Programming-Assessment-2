@@ -12,13 +12,11 @@ int main()
     printf("Enter a string: ");
     scanf("%99[^\n]", str);
 
-    // Find the length of the string
     while (str[length] != '\0')
     {
         length++;
     }
 
-    // Reverse the string
     for (i = 0; i < length / 2; i++)
     {
         temp = str[i];
